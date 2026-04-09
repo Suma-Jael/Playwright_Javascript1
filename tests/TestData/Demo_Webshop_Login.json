@@ -1,0 +1,50 @@
+[{ 
+
+        "Email":"suma.v@abc.com", 
+
+        "Password":"Jowin@7676629192", 
+
+        "Exp_Result":"Log out" 
+
+    }, 
+
+    { 
+
+        "Email":"Test123@test7837.com", 
+
+        "Password":"Jowin@7676629192", 
+
+        "Exp_Result":"No customer account found" 
+
+    }, 
+
+    { 
+
+        "Email":"suma.v@abc.com", 
+
+        "Password":"Jowin@6788947", 
+
+        "Exp_Result":"The credentials provided are incorrect" 
+
+    }, 
+
+    { 
+
+        "Email":"", 
+
+        "Password":"admin123", 
+
+        "Exp_Result":"No customer account found" 
+
+    }, 
+
+    { 
+
+        "Email":"suma.v@abc.com", 
+
+        "Password":"", 
+
+        "Exp_Result":"The credentials provided are incorrect" 
+
+    } 
+  ]

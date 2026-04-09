@@ -1,0 +1,152 @@
+{
+  "runId": "run-1775718020651",
+  "timestamp": "2026-04-09T07:00:20.651Z",
+  "tests": {
+    "[chromium] AddUser.spec.js::Add User @Smoke": {
+      "testId": "[chromium] AddUser.spec.js::Add User @Smoke",
+      "title": "Add User @Smoke",
+      "file": "AddUser.spec.js",
+      "status": "passed",
+      "duration": 28334,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 306,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 20,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 278,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 4593,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 925,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 89,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 76,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Admin' })",
+          "duration": 3252,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: ' Add' })",
+          "duration": 1409,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('.oxd-icon.bi-caret-down-fill.oxd-select-text--arrow').first()",
+          "duration": 379,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('option', { name: 'Admin' })",
+          "duration": 76,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('div:nth-child(3) > .oxd-input-group > div:nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text--after > .oxd-icon')",
+          "duration": 91,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByText('Enabled')",
+          "duration": 97,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 91,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"a\" getByRole('textbox', { name: 'Type for hints...' })",
+          "duration": 24,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 5021,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Press \"ArrowDown\"",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Press \"Enter\"",
+          "duration": 11,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Dixit0.06548401522989167\" getByRole('textbox').nth(2)",
+          "duration": 33,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin123\" getByRole('textbox').nth(3)",
+          "duration": 25,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin123\" getByRole('textbox').nth(4)",
+          "duration": 24,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Save' })",
+          "duration": 72,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('img', { name: 'profile picture' })",
+          "duration": 85,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('menuitem', { name: 'Logout' })",
+          "duration": 1444,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 151,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\AddUser-Add-User-Smoke-chromium\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chromium] AddUser.spec.js____Add User @Smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

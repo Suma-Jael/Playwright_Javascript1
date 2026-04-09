@@ -1,0 +1,73 @@
+{
+  "runId": "run-1775722564452",
+  "timestamp": "2026-04-09T08:16:04.452Z",
+  "tests": {
+    "[chrome] AddUser.spec.js::Add User @Smoke": {
+      "testId": "[chrome] AddUser.spec.js::Add User @Smoke",
+      "title": "Add User @Smoke",
+      "file": "AddUser.spec.js",
+      "status": "failed",
+      "duration": 22853,
+      "retry": 0,
+      "error": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('heading')\nExpected substring: \"Dashboard\"\nReceived string:    \"\"\n\nCall log:\n  - Expect \"toContainText\" with timeout 80000ms\n  - waiting for getByRole('heading')\n    - waiting for navigation to finish...\n\n    at C:\\Playwright_JS_Training\\tests\\UI_Test\\AddUser.spec.js:11:43",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 335,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 41,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 269,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 6522,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 2452,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 9507,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 34,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('button', { name: 'Login' })",
+          "duration": 92,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 177,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\AddUser-Add-User-Smoke-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] AddUser.spec.js____Add User @Smoke-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

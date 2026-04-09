@@ -1,0 +1,1 @@
+[{"uid":"8e2f6ec7f4667765","name":"Delete User and Verify Deletion @sanity","time":{"start":1775722766250,"stop":1775722844205,"duration":77955},"status":"passed","severity":"normal"},{"uid":"8cfb4c0f33ffea06","name":"OrangeHRM - Update user and verify update user @sanity","time":{"start":1775722845770,"stop":1775722942935,"duration":97165},"status":"failed","severity":"normal"}]

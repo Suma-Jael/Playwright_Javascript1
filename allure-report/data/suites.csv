@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","77955","Delete User and Verify Deletion @sanity","chrome","2026-04-09","passed","2026-04-09","","OrangeHRM_DeleteUser.spec.js","",""
+"","97165","OrangeHRM - Update user and verify update user @sanity","chrome","2026-04-09","failed","2026-04-09","","OrangeHRM_UpdateUser.spec.js","",""
